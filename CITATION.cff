@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it using the metadata below."
+title: "intellidynamics: Provenance-Backed Synthesis of the Dynamics of Intelligence"
+type: software
+authors:
+  - family-names: "Roost"
+    given-names: "Tyler"
+    alias: "TimeLordRaps"
+repository-code: "https://github.com/TimeLordRaps/intellidynamics"
+abstract: "Systematic literature atlas, taxonomy, provenance-backed knowledge graph, and reproducible baseline implementations for the dynamics of intelligence, serving as the established-science foundation for Advanced Intellidynamics."
+keywords:
+  - intellidynamics
+  - literature-synthesis
+  - dynamical-systems
+  - reinforcement-learning
+  - mesa-optimization
+  - ai-alignment
+version: 0.1.0
+date-released: 2026-12-25

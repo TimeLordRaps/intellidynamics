@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ID-DEF-001",
+    "title": "Spectral radius stability criterion for discrete LTI systems",
+    "provenance_classes": ["EXTERNAL_RESULT"],
+    "epistemic_tag": "[FORM]",
+    "status": "ESTABLISHED",
+    "human_contributors": ["Tyler Roost"],
+    "ai_contributors": ["AI research assistant"],
+    "date_recorded": "2026-12-25",
+    "dependencies": ["HI-MATH-001"],
+    "formal_verification_status": "NOT_ATTEMPTED",
+    "experimental_verification_status": "NOT_APPLICABLE"
+  },
+  {
+    "id": "ID-LIT-003",
+    "title": "Landauer erasure bound (1961)",
+    "provenance_classes": ["EXTERNAL_RESULT"],
+    "epistemic_tag": "[FORM]",
+    "status": "ESTABLISHED",
+    "human_contributors": ["Tyler Roost"],
+    "ai_contributors": ["AI research assistant"],
+    "date_recorded": "2026-12-25",
+    "dependencies": ["HI-PHYS-001"],
+    "formal_verification_status": "NOT_ATTEMPTED",
+    "experimental_verification_status": "REPLICATED"
+  },
+  {
+    "id": "ID-OPEN-002",
+    "title": "Gap between endogenous valence coupling and standard meta-RL / control theory",
+    "provenance_classes": ["OPEN_PROBLEM"],
+    "epistemic_tag": "[OPEN]",
+    "status": "OPEN",
+    "human_contributors": ["Tyler Roost"],
+    "ai_contributors": ["AI research assistant"],
+    "date_recorded": "2026-12-25",
+    "dependencies": ["ID-DEF-003", "ID-DEF-005"],
+    "formal_verification_status": "NOT_ATTEMPTED",
+    "experimental_verification_status": "NOT_ATTEMPTED"
+  }
+]
