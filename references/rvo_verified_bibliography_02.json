@@ -1,0 +1,45 @@
+{
+ "checked_on": "2026-12-25",
+ "checked_by": "Claude (AI), web search and page fetch in the round 2 session",
+ "method_note": "Bibliographic fields were taken only from pages loaded on 2026-12-25; both fetches were served from the fetch service's stored copies. Neither paper's full text was read. Continues references/verified_bibliography.json (40 items); 42 items in the two files.",
+ "items": [
+  {
+   "key": "desoer1970",
+   "authors": [
+    "C. Desoer"
+   ],
+   "year": 1970,
+   "title": "Slowly varying discrete system x_{i+1} = A_i x_i",
+   "venue": "Electronics Letters, vol. 6, no. 11, pp. 339-340",
+   "identifier": "doi:10.1049/el:19700239",
+   "what_it_establishes": "Per the abstract as loaded (symbols garbled on the page): if all eigenvalues of all matrices A_i lie in a disc inside the unit circle and the matrices vary sufficiently slowly, the system is stable; an explicit upper bound on the variation rate is given.",
+   "status": "verified",
+   "unverified_fields": [
+    "author given name (pages show 'Desoer, C.')"
+   ],
+   "source_checked": "https://scilit.com/publications/1128f43a0f287884528ab8057b3ec57f ; https://manuscript.isc.ac/Inventory/49/908624.htm",
+   "my_description_wrong": null,
+   "verification_note": "Title, journal, volume, issue, pages, year and DOI from the first page; author from the second. The full text was not read, so the exact statement and its hypotheses are not confirmed. Lemma 1 of theory/RVO_02_gain_rules.md is a bounded-total-variation statement, related to but not the same as a slow-variation-rate statement; this item is cited as the closest classical result, not as a source of Lemma 1."
+  },
+  {
+   "key": "lacerda2020",
+   "authors": [
+    "Márcio J. Lacerda",
+    "Cristiano M. Agulhari"
+   ],
+   "year": 2020,
+   "title": "Stability analysis of discrete-time LPV switched systems",
+   "venue": "arXiv preprint",
+   "identifier": "arXiv:2005.05822",
+   "what_it_establishes": "Per the abstract: stability conditions, as parameter-dependent linear matrix inequalities, for discrete-time switched systems whose modes are linear parameter-varying with arbitrarily fast parameters, using a Lyapunov function built on an augmented state.",
+   "status": "verified",
+   "unverified_fields": [
+    "journal version, if any"
+   ],
+   "source_checked": "https://www.arxiv.org/abs/2005.05822",
+   "my_description_wrong": null,
+   "verification_note": "Title, authors, date and abstract from the arXiv listing. Cited only as an example of the current literature on stability certificates for this class of systems. It was not checked whether it, or anything it cites, contains a statement equivalent to Theorem T1."
+  }
+ ],
+ "closest_prior_work_note": "No search was made for a published statement identical to Theorem T1 (the guard theorem). The parts are standard: stability of parameter-varying linear systems under slow or bounded parameter variation, observability, and joint spectral radius theory for switched systems. Anyone publishing T1 should first search the adaptive-control literature on normalization, dead zones and projection, and the switched-systems literature on state-dependent switching."
+}

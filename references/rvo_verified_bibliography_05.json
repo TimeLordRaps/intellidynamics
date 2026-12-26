@@ -1,0 +1,44 @@
+{
+ "checked_on": "2026-12-26",
+ "checked_by": "Claude (AI), web search and page fetch in the round 5 session",
+ "method_note": "Bibliographic fields were taken only from pages loaded on 2026-12-26. Neither work's full text was read in this session. Continues references/verified_bibliography.json (40 items) and references/verified_bibliography_02.json (2 items); 44 items in the three files.",
+ "items": [
+  {
+   "key": "hinrichsen1986",
+   "authors": [
+    "D. Hinrichsen",
+    "A. J. Pritchard"
+   ],
+   "year": 1986,
+   "title": "Stability radii of linear systems",
+   "venue": "Systems & Control Letters",
+   "identifier": "doi:10.1016/0167-6911(86)90094-0",
+   "what_it_establishes": "Cited only for the notion of a stability radius: the size of the smallest perturbation of a given structure that destroys stability, with complex and real perturbations distinguished. The statement of its results was not read in this session.",
+   "status": "verified",
+   "unverified_fields": [
+    "volume, issue and pages (not shown on the page loaded)"
+   ],
+   "source_checked": "https://portal.mardi4nfdi.de/wiki/Publication:1095097",
+   "my_description_wrong": null,
+   "verification_note": "Authors, title, journal, year and DOI from the page loaded. The description of the notion is from the session's general knowledge of the term, not from the paper."
+  },
+  {
+   "key": "kato1995",
+   "authors": [
+    "Tosio Kato"
+   ],
+   "year": 1995,
+   "title": "Perturbation Theory for Linear Operators",
+   "venue": "Springer, Classics in Mathematics, vol. 132, second edition (reprint)",
+   "identifier": "doi:10.1007/978-3-642-66282-9",
+   "what_it_establishes": "Cited for the first-order perturbation of a semisimple eigenvalue of a matrix (the perturbed eigenvalues are given, to first order, by the eigenvalues of the perturbation compressed to the eigenspace). The chapter reference in theory/RVO_05_vector_will.md (chapter II, finite-dimensional theory) is from the session's recollection of the book's layout and was not checked against the text.",
+   "status": "verified",
+   "unverified_fields": [
+    "chapter and section of the cited result"
+   ],
+   "source_checked": "https://link.springer.com/book/10.1007/978-3-642-66282-9",
+   "my_description_wrong": null,
+   "verification_note": "Author, title, edition, series, publisher, year, DOI and ISBN from the publisher's page (served from the fetch service's stored copy)."
+  }
+ ]
+}

@@ -16,3 +16,9 @@ Inherits foundational `HI-DEF-*` terms from [`hyperintelligence/TERMINOLOGY.md`]
 | `ID-DEF-010` | **Curry's Paradox** | Negation-free explosion derived from `C ↔ (C → Q)` in intuitionistic or classical logic with unrestricted contraction. | `EXTERNAL_RESULT` | `[FORM]` |
 | `ID-DEF-011` | **Belnap–Dunn Four-Valued Logic (`FDE`)** | Paraconsistent and paracomplete logic with truth values `NEITHER`, `FALSE`, `TRUE`, `BOTH` modeled as subsets of `{T, F}`. | `EXTERNAL_DEFINITION` | `[FORM]` |
 | `ID-DEF-012` | **Kripke Strong-Kleene (`K3`) Fixed Point** | Least fixed point of the monotone Strong-Kleene jump operator over partial truth assignments on self-referential sentence graphs. | `EXTERNAL_RESULT` | `[FRAME]` |
+
+## An earlier meaning of "Intellidynamics"
+
+The word also names the certified-intellidynamics fragment in `metamathethicology`. See "Terms with more than
+one recorded meaning" in
+[`hyperintelligence/TERMINOLOGY.md`](https://github.com/TimeLordRaps/hyperintelligence/blob/main/TERMINOLOGY.md).
